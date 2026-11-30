@@ -1,0 +1,20 @@
+[
+    {
+        "name": "Rahul",
+        "emp_id": "1",
+        "age": "22",
+        "department": "IT",
+        "designation": "developer",
+        "salary": "20000",
+        "email": "rahul@gmail.com"
+    },
+    {
+        "name": "Amit",
+        "emp_id": "2",
+        "age": "24",
+        "department": "HR",
+        "designation": "HR Manager",
+        "salary": "40000",
+        "email": "amit@gmail.com"
+    }
+]
